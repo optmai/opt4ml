@@ -6,7 +6,7 @@ nav_order: 9
 
 ## Lectures
 - Lecture 1: [Slide](lectures/Lecture_1_Convexity.pdf), [Video](https://youtu.be/Bbrp0o7VR6Y)
-- Lecture 2: [Slide](lectures/Lecture_2_Optimality_and_Duality.pdf), [Video](https://youtu.be/q1Yd5Kdzc-Q)
+- Lecture 2: [Slide](lectures/Lecture_2_Optimality_and_Duality.pdf), [Video](https://youtu.be/API9pQX0DGI)
 
 
 
