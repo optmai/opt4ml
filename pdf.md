@@ -1,6 +1,6 @@
 ---
 layout: page
-title: PDF
+title: Preprint
 nav_order: 9
 ---
 
