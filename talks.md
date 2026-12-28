@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Lectures&Talks
+title: Lectures & Talks
 nav_order: 9
 ---
 
